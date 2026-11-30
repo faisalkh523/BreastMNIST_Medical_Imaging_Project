@@ -226,7 +226,7 @@ jupyter notebook
 torch
 torchvision
 timm
-medmnist>=3.0
+medmnist
 scikit-learn
 numpy
 matplotlib
