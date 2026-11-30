@@ -1,4 +1,3 @@
-# BreastMNIST_Medical_Imaging_Project
 # Breast Ultrasound Classification on BreastMNIST: CNN vs ResNet-18 vs Vision Transformer
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
